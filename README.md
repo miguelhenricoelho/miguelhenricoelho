@@ -3,7 +3,7 @@
 </div>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,nodejs,express,react,vite,html,css,python,postgres,supabase,godot,git,github,figma,vscode&perline=8&theme=dark" alt="Java, JavaScript, Node.js, Express, React, Vite, HTML, CSS, Python, PostgreSQL, Supabase, Godot, Git, GitHub, Figma, VS Code">
+  <img src="https://skillicons.dev/icons?i=java,js,nodejs,express,react,html,css,postgres,supabase,godot,git,figma&perline=6&theme=dark" alt="Java, JavaScript, Node.js, Express, React, HTML, CSS, PostgreSQL, Supabase, Godot, Git, Figma">
 </p>
 
 <p align="left">
